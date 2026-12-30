@@ -25,6 +25,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Logistic Regression Training Loop](https://www.tensortonic.com/problems/logistic-regression-training?utm_source=github&utm_medium=community&utm_campaign=solutions) | Train binary logistic regression in NumPy using sigmoid probabilities, gradient descent, and learned weight and bias parameters. |
 | [Pad Sequences](https://www.tensortonic.com/problems/pad-sequences?utm_source=github&utm_medium=community&utm_campaign=solutions) | Pad or truncate variable-length token ID sequences in NumPy with configurable maximum length and padding values. |
 | [Implement Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. |
+| [Tokenization](https://www.tensortonic.com/research/transformer/transformers-tokenization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Build a word-level Transformer tokenizer with fixed special-token IDs, sorted vocabulary entries, encoding, and decoding. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/gulammustafa38?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
